@@ -37,7 +37,7 @@ def test_cupom_invalido_levanta_value_error():
 @pytest.mark.parametrize("valor, cupom, vip, esperado", [
     (200.0, None, False, 220.00),
     (200.01, None, False, 200.01),
-    (222.23, "VERAO10", False, 220.01),
+    (222.23, "VERAO10", False, 200.01),
     (100.0, "verao10", True, 90.00),
 ])
 def test_cenarios_limite_e_combinados(valor, cupom, vip, esperado):
